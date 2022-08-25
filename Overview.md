@@ -1,9 +1,15 @@
-Overview - Main Features
+# Overview - Main Features
+
 Manage a household inventory, with a focus on grocery items.
+
 Keep a Recipe Book.
+
 Track meals to be prepared.
+
 Generate Shopping Lists.
+
 Use the Daily report to change meals on the fly.
+
 Get alerts about when it's time to prepare a meal, start a defrost, or go to the store.
 
 ## Household Inventory
