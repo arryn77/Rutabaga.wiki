@@ -1,16 +1,15 @@
-# Codename: Rutabaga
-## Roadmap
+# Roadmap
 * [Rutabaga Roadmap](https://github.com/arryn77/Rutabaga/wiki/Rutabaga-Roadmap)
-## Concept
+# Concept
 * Overview
-### Stories
+## Stories
 * User Stories
 * API Stories
-### Architecture
+## Architecture
 * Project Layers
 * Technologies
 * Diagrams
-## Dev Notes
+# Dev Notes
 * Conventions
 * Diagrams
 * API Reference
