@@ -1,7 +1,7 @@
 # Codename: Rutabaga
 ## Concept
 * [Overview](https://github.com/arryn77/Rutabaga/wiki/Overview)
-* Out of Scope
+* [Out of Scope](https://github.com/arryn77/Rutabaga/wiki/Out-of-Scope)
 
 ### Stories
 * [User Stories](https://github.com/arryn77/Rutabaga/wiki/User-Stories)
